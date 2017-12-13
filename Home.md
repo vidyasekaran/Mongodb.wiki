@@ -9,3 +9,5 @@ https://www.mongodb.com/cloud
 
 Reading mongodb from 
 https://www.analyticsvidhya.com/blog/2015/06/beginners-guide-mongodb/
+
+https://www.w3resource.com/mongodb/introduction-mongodb.php
