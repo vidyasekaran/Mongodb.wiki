@@ -6,3 +6,6 @@ To use mongodb - signup - register and use
 https://www.mongodb.com/cloud
 
 1. I have created cluster - omguru / guru/guru - 
+
+Reading mongodb from 
+https://www.analyticsvidhya.com/blog/2015/06/beginners-guide-mongodb/
